@@ -305,7 +305,7 @@
           "id": "stock/record-movie",
           "label": "Record movie",
           "stage": "stock",
-          "result": "not-run",
+          "result": "fail",
           "passed": 0,
           "total": 1,
           "milestone": true
@@ -341,7 +341,7 @@
           "id": "stock/focus",
           "label": "Focus",
           "stage": "stock",
-          "result": "stale",
+          "result": "fail",
           "passed": 0,
           "total": 1,
           "milestone": true
@@ -350,7 +350,7 @@
           "id": "stock/lens",
           "label": "Lens",
           "stage": "stock",
-          "result": "stale",
+          "result": "fail",
           "passed": 0,
           "total": 1,
           "milestone": true
@@ -359,7 +359,7 @@
           "id": "stock/film-simulations",
           "label": "Film simulations",
           "stage": "stock",
-          "result": "stale",
+          "result": "fail",
           "passed": 0,
           "total": 1,
           "milestone": true
@@ -377,7 +377,7 @@
           "id": "stock/playback-movie",
           "label": "Playback movie",
           "stage": "stock",
-          "result": "not-run",
+          "result": "fail",
           "passed": 0,
           "total": 1,
           "milestone": true
@@ -2155,7 +2155,9 @@
       "total": 1
     },
     "record-movie": {
-      "result": "not-run"
+      "result": "fail",
+      "passed": 0,
+      "total": 2
     },
     "control-input": {
       "result": "pass",
@@ -2163,17 +2165,17 @@
       "total": 7
     },
     "focus": {
-      "result": "stale",
+      "result": "fail",
       "passed": 0,
       "total": 1
     },
     "lens": {
-      "result": "stale",
+      "result": "fail",
       "passed": 0,
       "total": 3
     },
     "film-simulations": {
-      "result": "stale",
+      "result": "fail",
       "passed": 0,
       "total": 11
     },
@@ -2183,7 +2185,9 @@
       "total": 4
     },
     "playback-movie": {
-      "result": "not-run"
+      "result": "fail",
+      "passed": 0,
+      "total": 4
     },
     "develop-raw": {
       "result": "pass",
